@@ -1,0 +1,589 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2820
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww29200\viewh16040\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="zh-HK">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>\uc0\u34253 \u31070 \u20013 \u25991  | Manson Chinese</title>\
+    <meta name="description" content="Manson Blue God Chinese - DSE \uc0\u20013 \u25991 \u31185 \u23560 \u26989 \u35036 \u32722 \u65292 \u23560 \u31185 \u23560 \u25945 \u65292 \u25104 \u32318 \u20445 \u35657 \u12290 ">\
+    <script src="https://cdn.tailwindcss.com"></script>\
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">\
+    <style>\
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap');\
+        \
+        :root \{\
+            --primary-dark: #0f172a;\
+            --primary-blue: #1e3a8a;\
+            --accent-gold: #d4af37;\
+            --text-body: #334155;\
+            --bg-light: #f8fafc;\
+        \}\
+\
+        body \{\
+            font-family: 'Noto Sans TC', sans-serif;\
+            background-color: var(--bg-light);\
+            color: var(--text-body);\
+        \}\
+\
+        h1, h2, h3, h4, .serif-font \{\
+            font-family: 'Noto Serif TC', serif;\
+        \}\
+\
+        /* Hero Background */\
+        .hero-bg \{\
+            background-color: var(--primary-dark);\
+            background-image: linear-gradient(rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.85)), url('\uc0\u23416 \u29983 \u19978 \u35506 .jpg');\
+            background-size: cover;\
+            background-position: center;\
+            background-attachment: fixed;\
+        \}\
+\
+        .gold-text \{\
+            color: var(--accent-gold);\
+            background: linear-gradient(to right, #d4af37, #f3e5ab, #d4af37);\
+            -webkit-background-clip: text;\
+            background-clip: text;\
+            color: transparent;\
+            color: #d4af37; /* Fallback */\
+        \}\
+        \
+        .tab-btn \{\
+            transition: all 0.3s ease;\
+            position: relative;\
+        \}\
+        .tab-btn.active \{\
+            color: var(--accent-gold);\
+            font-weight: 700;\
+        \}\
+        .tab-btn.active::after \{\
+            content: '';\
+            position: absolute;\
+            bottom: -8px;\
+            left: 50%;\
+            transform: translateX(-50%);\
+            width: 40px;\
+            height: 3px;\
+            background-color: var(--accent-gold);\
+        \}\
+\
+        .content-section \{\
+            display: none;\
+        \}\
+        .content-section.active \{\
+            display: block;\
+        \}\
+\
+        .feature-card \{\
+            transition: transform 0.3s ease, box-shadow 0.3s ease;\
+        \}\
+        .feature-card:hover \{\
+            transform: translateY(-5px);\
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);\
+        \}\
+\
+        /* Image styling */\
+        .profile-image-container \{\
+            border: 4px solid var(--accent-gold);\
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);\
+        \}\
+\
+        /* --- Scroll Reveal Animation --- */\
+        .reveal \{\
+            opacity: 0;\
+            transform: translateY(30px);\
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1); /* Soft ease-out */\
+        \}\
+\
+        .reveal.active \{\
+            opacity: 1;\
+            transform: translateY(0);\
+        \}\
+\
+        /* Stagger delays for grids */\
+        .delay-100 \{ transition-delay: 0.1s; \}\
+        .delay-200 \{ transition-delay: 0.2s; \}\
+        .delay-300 \{ transition-delay: 0.3s; \}\
+    </style>\
+</head>\
+<body>\
+\
+    <!-- Navigation Header -->\
+    <header class="bg-white shadow-md sticky top-0 z-50">\
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\
+            <div class="flex justify-between items-center h-20">\
+                <!-- Logo -->\
+                <div class="flex items-center gap-3">\
+                    <!-- Filename: logo .png -->\
+                    <img src="logo .png" alt="Manson Logo" class="h-12 w-auto object-contain">\
+                    <div class="flex flex-col">\
+                        <span class="text-xl font-bold text-slate-900 serif-font tracking-wide">\uc0\u34253 \u31070 \u20013 \u25991 </span>\
+                        <span class="text-[10px] text-slate-500 uppercase tracking-widest">Manson Chinese</span>\
+                    </div>\
+                </div>\
+\
+                <!-- Desktop Navigation -->\
+                <nav class="hidden md:flex space-x-12">\
+                    <button onclick="switchTab('profile')" id="nav-profile" class="tab-btn active text-slate-600 hover:text-slate-900 text-lg">\
+                        \uc0\u23566 \u24107 \u31777 \u20171 \
+                    </button>\
+                    <button onclick="switchTab('courses')" id="nav-courses" class="tab-btn text-slate-600 hover:text-slate-900 text-lg">\
+                        \uc0\u35506 \u31243 \u23560 \u21312 \
+                    </button>\
+                </nav>\
+\
+                <!-- CTA -->\
+                <a href="https://wa.link/iyr24t" target="_blank" class="hidden md:flex bg-slate-900 text-white px-6 py-2 rounded-sm hover:bg-slate-800 transition items-center gap-2 text-sm font-medium">\
+                    <i class="fab fa-whatsapp"></i> \uc0\u35506 \u31243 \u26597 \u35426 \
+                </a>\
+\
+                <!-- Mobile Menu Button -->\
+                <button class="md:hidden text-slate-900 text-2xl" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">\
+                    <i class="fas fa-bars"></i>\
+                </button>\
+            </div>\
+        </div>\
+        <!-- Mobile Menu -->\
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-50 border-t p-4 space-y-4">\
+            <button onclick="switchTab('profile'); document.getElementById('mobile-menu').classList.add('hidden')" class="block w-full text-left font-bold text-slate-800 py-2">\uc0\u23566 \u24107 \u31777 \u20171 </button>\
+            <button onclick="switchTab('courses'); document.getElementById('mobile-menu').classList.add('hidden')" class="block w-full text-left font-bold text-slate-800 py-2">\uc0\u35506 \u31243 \u23560 \u21312 </button>\
+        </div>\
+    </header>\
+\
+    <!-- ========================================== -->\
+    <!-- SECTION 1: TEACHER PROFILE -->\
+    <!-- ========================================== -->\
+    <main id="view-profile" class="content-section active">\
+        \
+        <!-- Profile Hero -->\
+        <section class="hero-bg text-white py-24 relative overflow-hidden">\
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col-reverse md:flex-row items-center gap-12">\
+                <div class="md:w-1/2 z-10 reveal">\
+                    <div class="inline-block border border-amber-400 text-amber-400 px-3 py-1 text-sm tracking-widest mb-6 bg-slate-900/50 backdrop-blur-sm">\
+                        DSE \uc0\u20013 \u25991  / \u20013 \u21490 \u38617 \u31185  5**\
+                    </div>\
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6 serif-font leading-tight drop-shadow-lg">\
+                        \uc0\u38738 \u20986 \u26044 \u34253 <br>\
+                        <span class="gold-text">\uc0\u26356 \u21213 \u26044 \u34253 </span>\
+                    </h1>\
+                    <p class="text-slate-200 text-lg mb-8 leading-relaxed max-w-2xl drop-shadow-md">\
+                        \uc0\u20013 \u25991 \u26377 \u21443 \u32771 \u31572 \u26696 \u65292 \u20294 \u27794 \u26377 \u27161 \u28310 \u31572 \u26696 \u12290 \u25105 \u21487 \u20197 \u35731 \u20320 \u23531 \u20986 \u35413 \u20998 \u28310 \u21063 \u35041 \u30340 \u31572 \u26696 \u65292 \u20063 \u21487 \u20197 \u24171 \u21161 \u20320 \u25214 \u21040 \u20320 \u20154 \u29983 \u30340 \u31572 \u26696 \u12290 \
+                    </p>\
+                    <div class="flex gap-6 text-sm tracking-widest text-slate-300">\
+                        <span>#\uc0\u23560 \u31185 \u23560 \u25945 </span>\
+                        <span>#\uc0\u26694 \u26550 \u25945 \u23416 </span>\
+                        <span>#MansonChinese</span>\
+                    </div>\
+                </div>\
+                <!-- Portrait -->\
+                <div class="md:w-1/2 flex justify-center md:justify-end z-10 relative reveal delay-200">\
+                    <div class="relative w-[300px] h-[300px] md:w-[400px] md:h-[400px]">\
+                        <!-- Decorative glow -->\
+                        <div class="absolute inset-0 bg-blue-500 rounded-full filter blur-[100px] opacity-30"></div>\
+                        <!-- Filename: Image of teacher .jpg -->\
+                        <img src="Image of teacher .jpg" alt="Manson Blue God" class="w-full h-full object-contain relative z-10 drop-shadow-2xl hover:scale-105 transition duration-500">\
+                    </div>\
+                </div>\
+            </div>\
+        </section>\
+\
+        <!-- About / Credentials -->\
+        <section class="py-20 bg-white">\
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">\
+                <div class="text-center mb-16 reveal">\
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4 serif-font">\uc0\u38364 \u26044  Manson</h2>\
+                    <div class="w-16 h-1 bg-amber-400 mx-auto"></div>\
+                </div>\
+                \
+                <div class="flex flex-col md:flex-row gap-12 items-center">\
+                    <div class="md:w-1/2 prose prose-lg text-slate-600 reveal">\
+                        <p class="text-xl font-serif text-slate-800 mb-6 leading-relaxed">\
+                            \uc0\u12300 \u34253 \u31070 \u20013 \u25991 \u12301 \u36889 \u20491 \u21517 \u23383 \u20006 \u19981 \u26159 \u33258 \u25088 \u65292 \u32780 \u26159 \u25105 \u30456 \u20449 <span class="text-blue-700 font-bold">\u12300 \u38738 \u20986 \u26044 \u34253 \u12301 </span>\u30340 \u36947 \u29702 \u12290 \
+                        </p>\
+                        <p class="mb-4">\
+                            \uc0\u25105 \u22987 \u32066 \u30456 \u20449 \u21482 \u35201 \u25105 \u33021 \u36948 \u21040 \u30446 \u27161 \u65292 \u20320 \u20497 \u20063 \u21487 \u20197 \u25104 \u21151 \u12290 \u23416 \u29983 \u32570 \u20047 \u30340 \u24448 \u24448 \u19981 \u26159 \u21162 \u21147 \u65292 \u32780 \u26159 \u19968 \u20491 \u36969 \u21512 \u30340 \u32769 \u24107 \u12290 \
+                        </p>\
+                        <p class="mb-6">\
+                            <strong>\uc0\u31995 \u20986 \u21517 \u38272  \'97\'97 \u39321 \u28207 \u20013 \u25991 \u22823 \u23416 \u20013 \u25991 \u31995 </strong>\u65292 \u20006 \u22312  DSE \u32771 \u29554 \u38617 \u31185  5**\u12290 \
+                            <br>\
+                            \uc0\u20316 \u28858 \u31185 \u29677 \u20986 \u36523 \u30340 \u25033 \u35430 \u23560 \u23478 \u65292 \u25105 \u28145 \u30693 \u32771 \u35430 \u36938 \u25138 \u35215 \u21063 \u65292 \u26356 \u26126 \u30333 \u23416 \u29983 \u22312 \u20659 \u32113 \u25945 \u23416 \u19979 \u30340 \u28961 \u21147 \u24863 \u12290 \
+                        </p>\
+                        <div class="flex gap-4">\
+                            <div class="flex items-center text-sm font-bold text-slate-800">\
+                                <i class="fas fa-check-circle text-amber-500 mr-2"></i> \uc0\u20013 \u22823 \u20013 \u25991 \u31995 \
+                            </div>\
+                            <div class="flex items-center text-sm font-bold text-slate-800">\
+                                <i class="fas fa-check-circle text-amber-500 mr-2"></i> \uc0\u38617 \u31185  5**\
+                            </div>\
+                        </div>\
+                    </div>\
+                    <!-- Evidence Image -->\
+                    <div class="md:w-1/2 reveal delay-200">\
+                        <div class="bg-slate-100 p-2 rounded-lg shadow-xl transform rotate-2 hover:rotate-0 transition duration-500">\
+                            <!-- Filename: DSE \uc0\u25104 \u32318 \u21934 .png -->\
+                            <img src="DSE \uc0\u25104 \u32318 \u21934 .png" alt="DSE 5** Certificate" class="w-full h-auto rounded border border-slate-200">\
+                            <p class="text-center text-xs text-slate-500 mt-2">DSE \uc0\u23526 \u25136 \u20339 \u32318 \u35657 \u26126 </p>\
+                        </div>\
+                    </div>\
+                </div>\
+            </div>\
+        </section>\
+\
+        <!-- Teaching Philosophy -->\
+        <section class="py-20 bg-slate-900 text-white relative">\
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\
+                <div class="text-center mb-16 reveal">\
+                    <h2 class="text-3xl font-bold text-white mb-4 serif-font">\uc0\u25945 \u23416 \u38617 \u37325 \u30446 \u30340 </h2>\
+                    <p class="text-slate-400">\uc0\u38754 \u23565 \u19981 \u21516 \u38656 \u27714 \u30340 \u23416 \u29983 \u65292 \u25105 \u26377 \u20841 \u22871 \u25945 \u23416 \u37007 \u36655 </p>\
+                </div>\
+\
+                <div class="grid md:grid-cols-2 gap-8">\
+                    <div class="bg-slate-800/50 backdrop-blur border border-slate-700 p-10 hover:bg-slate-800 transition duration-300 reveal">\
+                        <div class="text-amber-400 text-5xl mb-6 opacity-20 font-serif">01</div>\
+                        <h3 class="text-2xl font-bold mb-4">\uc0\u25104 \u23601 \u30446 \u30340 </h3>\
+                        <p class="text-slate-300 mb-4 leading-relaxed">\
+                            \uc0\u37341 \u23565 \u19981 \u21916 \u27489 \u20013 \u25991 \u12289 \u21482 \u27714 \u20998 \u25976 \u30340 \u23416 \u29983 \u12290 \u25105 \u35342 \u21421 \u38515 \u35422 \u28651 \u35519 \u12290 \u25105 \u26371 \u29992 \u26368 <strong>\u31777 \u21934 \u30452 \u30333 </strong>\u12289 <strong>\u21487 \u37327 \u21270 </strong>\u30340 \u26041 \u24335 \u65288 \u26694 \u26550 \u12289 \u20844 \u24335 \u65289 \u65292 \u21161 \u20320 \u39640 \u25928 \u36948 \u27161 \u12290 \
+                        </p>\
+                    </div>\
+                    <div class="bg-slate-800/50 backdrop-blur border border-slate-700 p-10 hover:bg-slate-800 transition duration-300 reveal delay-200">\
+                        <div class="text-amber-400 text-5xl mb-6 opacity-20 font-serif">02</div>\
+                        <h3 class="text-2xl font-bold mb-4">\uc0\u36861 \u27714 \u24847 \u32681 </h3>\
+                        <p class="text-slate-300 mb-4 leading-relaxed">\
+                            \uc0\u37341 \u23565 \u21916 \u27489 \u20013 \u25991 \u30340 \u23416 \u29983 \u12290 \u20013 \u25991 \u19981 \u21482 \u26159 \u31185 \u30446 \u65292 \u26356 \u26159 \u35486 \u35328 \u33287 \u25991 \u21270 \u12290 \u25105 \u26371 \u24341 \u23566 \u20320 \u20497 \u24863 \u21463 \u25991 \u23416 \u20043 \u32654 \u65292 \u28415 \u36275 \u24515 \u20013 \u23565 \u26044 \u12300 \u35712 \u20013 \u25991 \u12301 \u30340 \u24847 \u32681 \u36861 \u27714 \u12290 \
+                        </p>\
+                    </div>\
+                </div>\
+            </div>\
+        </section>\
+\
+        <!-- Teaching Style Features with Class Photo -->\
+        <section class="py-20 bg-slate-50">\
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">\
+                <div class="grid md:grid-cols-2 gap-12 items-center">\
+                    <div class="order-2 md:order-1 grid grid-cols-2 gap-4">\
+                        <div class="p-6 bg-white shadow-sm rounded-lg text-center reveal">\
+                            <i class="fab fa-whatsapp text-3xl text-slate-800 mb-3"></i>\
+                            <h4 class="font-bold">\uc0\u26377 \u21839 \u24517 \u31572 </h4>\
+                            <p class="text-xs text-slate-500 mt-1">24/7 \uc0\u31186 \u22238 </p>\
+                        </div>\
+                        <div class="p-6 bg-white shadow-sm rounded-lg text-center reveal delay-100">\
+                            <i class="fas fa-edit text-3xl text-slate-800 mb-3"></i>\
+                            <h4 class="font-bold">\uc0\u23458 \u35069 \u21270 \u35413 \u35486 </h4>\
+                            <p class="text-xs text-slate-500 mt-1">\uc0\u37341 \u23565 \u24615 \u24314 \u35696 </p>\
+                        </div>\
+                        <div class="p-6 bg-white shadow-sm rounded-lg text-center reveal delay-200">\
+                            <i class="fas fa-cubes text-3xl text-slate-800 mb-3"></i>\
+                            <h4 class="font-bold">\uc0\u26694 \u26550 \u24335 \u25945 \u23416 </h4>\
+                            <p class="text-xs text-slate-500 mt-1">\uc0\u25277 \u35937 \u27010 \u24565 \u20855 \u39636 \u21270 </p>\
+                        </div>\
+                        <div class="p-6 bg-white shadow-sm rounded-lg text-center reveal delay-300">\
+                            <i class="fas fa-heart text-3xl text-slate-800 mb-3"></i>\
+                            <h4 class="font-bold">\uc0\u31309 \u26997 \u38364 \u27880 </h4>\
+                            <p class="text-xs text-slate-500 mt-1">\uc0\u20134 \u24107 \u20134 \u21451 </p>\
+                        </div>\
+                    </div>\
+                    <div class="order-1 md:order-2 reveal">\
+                        <h2 class="text-3xl font-bold text-slate-900 mb-6 serif-font">\uc0\u34253 \u31070 \u25945 \u23416 \u29305 \u33394 </h2>\
+                        <div class="rounded-2xl overflow-hidden shadow-2xl rotate-1 hover:rotate-0 transition duration-500">\
+                            <!-- Filename: \uc0\u27491 \u22312 \u25945 \u26360 \u30340 \u20596 \u25293 .jpg -->\
+                            <img src="\uc0\u27491 \u22312 \u25945 \u26360 \u30340 \u20596 \u25293 .jpg" alt="Teaching Environment" class="w-full h-auto object-cover">\
+                        </div>\
+                        <p class="text-sm text-center text-slate-500 mt-4 italic">\uc0\u30495 \u23526 \u35506 \u22530 \u20596 \u25293 \u65292 \u23416 \u32722 \u27675 \u22285 \u28611 \u21402 </p>\
+                    </div>\
+                </div>\
+            </div>\
+        </section>\
+\
+    </main>\
+\
+    <!-- ========================================== -->\
+    <!-- SECTION 2: COURSES -->\
+    <!-- ========================================== -->\
+    <main id="view-courses" class="content-section">\
+        \
+        <!-- Course Header -->\
+        <section class="bg-white py-16 border-b border-gray-200">\
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">\
+                <span class="text-amber-600 font-bold tracking-widest text-xs uppercase mb-2 block">Curriculum</span>\
+                <h1 class="text-4xl md:text-5xl font-bold text-slate-900 serif-font mb-6">\uc0\u35506 \u31243 \u23560 \u21312 </h1>\
+                <p class="text-slate-500 max-w-2xl mx-auto">\
+                    \uc0\u24478 \u22522 \u30990 \u37723 \u36896 \u21040 \u31070 \u22120 \u29001 \u25104 \u65292 \u25552 \u20379 \u23436 \u25972 \u30340 \u21319 \u23416 \u38542 \u26799 \u12290 <br>\u37197 \u21512 \u29544 \u23478 \u31934 \u32654 \u31558 \u35352 \u65292 \u35731 \u23416 \u32722 \u25104 \u28858 \u20139 \u21463 \u12290 \
+                </p>\
+            </div>\
+        </section>\
+\
+        <!-- Course Cards with Covers -->\
+        <section class="py-16 bg-slate-50">\
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">\
+                \
+                <!-- F4/5 Regular -->\
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col md:flex-row feature-card reveal">\
+                    <div class="md:w-1/3 relative">\
+                        <!-- Filename: 6.jpg -->\
+                        <img src="6.jpg" alt="Foundation Course Note" class="w-full h-full object-cover absolute inset-0">\
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">\
+                            <div class="text-white">\
+                                <span class="text-xs font-bold bg-amber-500 text-black px-2 py-1 rounded">Regular</span>\
+                                <h3 class="text-2xl font-bold mt-2">F4/5 \uc0\u22522 \u30990 \u37723 \u36896 </h3>\
+                            </div>\
+                        </div>\
+                    </div>\
+                    <div class="md:w-2/3 p-8">\
+                        <p class="text-slate-600 mb-6 font-medium">\uc0\u24490 \u24207 \u28472 \u36914 \u65292 \u23559 \u25277 \u35937 \u27010 \u24565 \u20855 \u39636 \u21270 \u12290 \u24314 \u31435 \u31337 \u22266 \u35486 \u25991 \u26681 \u22522 \u12290 </p>\
+                        <div class="grid md:grid-cols-2 gap-6">\
+                            <ul class="space-y-2 text-sm text-slate-600">\
+                                <li class="font-bold text-slate-900 border-b pb-1 mb-2">\uc0\u21367 \u19968 \u65306 \u38321 \u35712 </li>\
+                                <li><i class="fas fa-check text-green-500 mr-2"></i> \uc0\u33836 \u33021 \u31572 \u38988 \u26694 \u26550 </li>\
+                                <li><i class="fas fa-check text-green-500 mr-2"></i> \uc0\u25991 \u35328 \u25286 \u35299 \u20998 \u26512 </li>\
+                                <li><i class="fas fa-check text-green-500 mr-2"></i> \uc0\u23450 \u26399 \u36104 \u36865 \u31684 \u25991 \u25945 \u23416 </li>\
+                            </ul>\
+                            <ul class="space-y-2 text-sm text-slate-600">\
+                                <li class="font-bold text-slate-900 border-b pb-1 mb-2">\uc0\u21367 \u20108 \u65306 \u23531 \u20316 </li>\
+                                <li><i class="fas fa-check text-green-500 mr-2"></i> \uc0\u30452 \u35264 \u39640 \u20998 \u20316 \u25991 \u26694 \u26550 </li>\
+                                <li><i class="fas fa-check text-green-500 mr-2"></i> \uc0\u22823 \u37327 \u20363 \u23376 \u21450 \u20339 \u35422 \u20339 \u21477 \u65292 \u25298 \u32085 \u32972 \u35494 \u26222 \u36890 \u32592 \u38957 \u21477 \u23376 </li>\
+                                <li><i class="fas fa-check text-green-500 mr-2"></i> \uc0\u34701 \u20837 \u27511 \u21490 \u21517 \u33879 \u32032 \u26448 </li>\
+                            </ul>\
+                        </div>\
+                    </div>\
+                </div>\
+\
+                <!-- F6 Advanced (Split Part 1: Course) -->\
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col md:flex-row feature-card reveal">\
+                    <div class="md:w-1/3 relative">\
+                        <!-- Filename: 8.jpg -->\
+                        <img src="8.jpg" alt="Advanced Course Note" class="w-full h-full object-cover absolute inset-0">\
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">\
+                            <div class="text-white">\
+                                <span class="text-xs font-bold bg-red-500 text-white px-2 py-1 rounded">F6 \uc0\u35506 \u31243 </span>\
+                                <h3 class="text-2xl font-bold mt-2">\uc0\u31070 \u22120 \u29001 \u25104 </h3>\
+                            </div>\
+                        </div>\
+                    </div>\
+                    <div class="md:w-2/3 p-8">\
+                        <p class="text-slate-600 mb-6 font-medium">\uc0\u37341 \u23565  F6 \u23416 \u29983 \u35373 \u35336 \u65292 \u26997 \u20855 \u37341 \u23565 \u24615 \u30340 \u25945 \u23416 \u20839 \u23481 \u65292 \u26368 \u30701 \u26178 \u38291 \u29554 \u24471  DSE-Ready \u29376 \u24907 \u12290 </p>\
+                        <ul class="space-y-3 text-sm text-slate-600">\
+                            <li><i class="fas fa-check-circle text-red-500 mr-2"></i> <strong>\uc0\u27599 \u26376 \u29544 \u31435 \u20027 \u38988 \u65306 </strong>\u26997 \u20855 \u37341 \u23565 \u24615 \u65292 \u30906 \u20445 \u20840 \u38754 \u35206 \u33995 \u32771 \u40670 \u12290 </li>\
+                            <li><i class="fas fa-check-circle text-red-500 mr-2"></i> <strong>\uc0\u20633 \u25136  DSE \u37197 \u22871 \u65306 </strong>\u38468 \u36865 \u12300 \u25991 \u35328 \u35422 \u24409 \u24517 \u20633 \u20043 \u36984 \u12301 \u12289 \u12300 \u21313 \u20108 \u31687 \u31684 \u25991 \u35422 \u35299 \u32244 \u32722 \u12301 \u12290 </li>\
+                            <li><i class="fas fa-check-circle text-red-500 mr-2"></i> <strong>\uc0\u26997 \u36895 \u25552 \u21319 \u65306 </strong>DSE \u21069 \u26997 \u36895 \u29087 \u24713 \u25216 \u24039 \u65292 \u38928 \u20633 \u22909 \u36814 \u25136 \u20844 \u38283 \u35430 \u12290 </li>\
+                        </ul>\
+                    </div>\
+                </div>\
+\
+                <!-- F6 Mock Class (Split Part 2: Mock) -->\
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col md:flex-row feature-card border-l-8 border-purple-600 reveal">\
+                    <div class="md:w-1/3 relative">\
+                        <!-- Filename: 7.jpg -->\
+                        <img src="7.jpg" alt="Mock Class Note" class="w-full h-full object-cover absolute inset-0">\
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">\
+                            <div class="text-white">\
+                                <span class="text-xs font-bold bg-purple-600 text-white px-2 py-1 rounded">F6 \uc0\u23526 \u25136 </span>\
+                                <h3 class="text-2xl font-bold mt-2">Mock Class</h3>\
+                            </div>\
+                        </div>\
+                    </div>\
+                    <div class="md:w-2/3 p-8">\
+                        <p class="text-slate-600 mb-6 font-medium">\uc0\u31934 \u24515 \u28846 \u35069 \u30340 \u23526 \u25136 \u35347 \u32244 \u65292 \u20445 \u25345 \u23416 \u29983 \u26368 \u20339 \u25033 \u35430 \u29376 \u24907 \u12290 </p>\
+                        \
+                        <!-- Emphasized Banner -->\
+                        <div class="mb-6 p-4 bg-purple-50 rounded-lg border border-purple-200 shadow-sm">\
+                            <div class="flex items-start">\
+                                <i class="fas fa-medal text-purple-600 text-xl mt-1 mr-3"></i>\
+                                <div>\
+                                    <h4 class="font-bold text-purple-900 text-lg mb-1">\uc0\u19968 \u22530 \u19968 \u20221  Mock</h4>\
+                                    <p class="text-purple-700 font-bold">\uc0\u32085 \u23565 \u29544 \u23478 \u21450 \u20223 \u25928  DSE \u20986 \u38988 \u36264 \u21218 \u21450 \u27169 \u24335 </p>\
+                                </div>\
+                            </div>\
+                        </div>\
+\
+                        <div class="grid md:grid-cols-2 gap-6">\
+                            <div class="bg-purple-50 p-4 rounded-lg">\
+                                <h4 class="font-bold text-purple-900 mb-2 flex items-center"><i class="fas fa-file-alt mr-2"></i> \uc0\u35506 \u22530 \u23433 \u25490 </h4>\
+                                <p class="text-sm text-purple-800">\uc0\u19968 \u20491 \u26376 \u19977 \u22530 \u21450 \u19968 \u22530 \u35299 \u21367 \u29677 \u12290 </p>\
+                            </div>\
+                            <div class="bg-purple-50 p-4 rounded-lg">\
+                                <h4 class="font-bold text-purple-900 mb-2 flex items-center"><i class="fas fa-plus-circle mr-2"></i> \uc0\u38989 \u22806 \u37197 \u22871 </h4>\
+                                <p class="text-sm text-purple-800">\uc0\u38989 \u22806 \u38468 \u36865 \u25991 \u35328 \u25991  Mock \u20316 \u28858 \u35506 \u24460 \u32244 \u32722 \u12290 </p>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </div>\
+\
+                <!-- Intensive Courses (Grid) -->\
+                <div class="grid md:grid-cols-2 gap-6">\
+                    <!-- Summer / Intensive -->\
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition group reveal">\
+                        <div class="h-48 overflow-hidden relative">\
+                            <!-- Filename: 9.jpg -->\
+                            <img src="9.jpg" alt="Intensive Note" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">\
+                            <div class="absolute top-2 right-2 bg-blue-600 text-white text-xs font-bold px-2 py-1 rounded">Intensive</div>\
+                        </div>\
+                        <div class="p-6">\
+                            <h3 class="font-bold text-lg mb-2">\uc0\u26997 \u36895 \u34909 \u21050 \u35506 \u31243 </h3>\
+                            <!-- Updated and Emphasized Text -->\
+                            <p class="text-sm text-blue-700 font-bold mb-2">\
+                                \uc0\u20841 \u20491 \u26376 \u36861 \u22238 \u19968 \u25972 \u24180 \u36914 \u24230 \u65281 \
+                            </p>\
+                            <p class="text-xs text-slate-500 mb-4">\
+                                \uc0\u23559 \u25152 \u26377 \u24517 \u23416 \u25216 \u24039 \u21450 \u27010 \u24565 \u28611 \u32302 \u33267 \u20841 \u20491 \u26376 \u20839 \u65292 \u26997 \u36895 \u25484 \u25569  DSE \u38364 \u37749 \u12290 \
+                            </p>\
+                            <ul class="text-sm space-y-1 text-slate-700">\
+                                <li>\'95 \uc0\u21367 \u19968 \u31572 \u38988 \u26694 \u26550 </li>\
+                                <li>\'95 \uc0\u21367 \u20108 \u36895 \u25104 \u25945 \u23416 </li>\
+                                <li>\'95 \uc0\u38468 \u36865  Full Set Mock</li>\
+                            </ul>\
+                        </div>\
+                    </div>\
+\
+                    <!-- 12 Chapters -->\
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition group reveal delay-100">\
+                        <div class="h-48 overflow-hidden relative">\
+                            <!-- Filename: 5.jpg -->\
+                            <img src="5.jpg" alt="12 Chapters Note" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">\
+                            <div class="absolute top-2 right-2 bg-green-600 text-white text-xs font-bold px-2 py-1 rounded">\uc0\u31684 \u25991 </div>\
+                        </div>\
+                        <div class="p-6">\
+                            <h3 class="font-bold text-lg mb-2">\uc0\u21313 \u20108 \u31687 \u31684 \u25991  Intensive</h3>\
+                            <p class="text-xs text-slate-500 mb-4">\uc0\u31337 \u22266 \u30002 \u37096 \u20998 \u25976 </p>\
+                            <ul class="text-sm space-y-1 text-slate-700">\
+                                <li>\'95 \uc0\u38728 \u27963 \u35506 \u22530 \u23433 \u25490 </li>\
+                                <li>\'95 \uc0\u29544 \u23478 \u35430 \u38988  + Mock</li>\
+                                <li>\'95 Live / Video \uc0\u37325 \u28331 </li>\
+                            </ul>\
+                        </div>\
+                    </div>\
+\
+                    <!-- TIP CLASS -->\
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition group reveal delay-200">\
+                        <div class="h-48 overflow-hidden relative">\
+                            <!-- Filename: 5.jpg (Reused) -->\
+                            <img src="5.jpg" alt="Tip Class Note" class="w-full h-full object-cover group-hover:scale-110 transition duration-500 brightness-75 sepia">\
+                            <div class="absolute top-2 right-2 bg-amber-500 text-white text-xs font-bold px-2 py-1 rounded">TIP CLASS</div>\
+                        </div>\
+                        <div class="p-6">\
+                            <h3 class="font-bold text-lg mb-2">\uc0\u21313 \u20108 \u31687 \u31684 \u25991  TIP CLASS</h3>\
+                            <p class="text-xs text-slate-500 mb-4">\uc0\u22823 \u32771 \u21069 \u34909 \u21050 \u65292 \u31337 \u22266 \u31684 \u25991 \u20998 \u25976 </p>\
+                            <ul class="text-sm space-y-1 text-slate-700">\
+                                <li>\'95 \uc0\u21435 \u34154 \u23384 \u33729 \u65292 \u37325 \u28331 \u37325 \u40670 </li>\
+                                <li>\'95 \uc0\u22823 \u37327 \u35336 \u26178 \u29544 \u23478 \u35430 \u38988 </li>\
+                                <li>\'95 \uc0\u20272 \u35336 \u32771 \u26680 \u31684 \u22285 \u21450 \u38988 \u22411 </li>\
+                            </ul>\
+                        </div>\
+                    </div>\
+\
+                    <!-- Extra Resources (Text Only) -->\
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition group border border-slate-200 flex flex-col reveal delay-300">\
+                        \
+                        <!-- Text Section -->\
+                        <div class="w-full p-6 flex flex-col justify-center">\
+                            <div class="flex items-center gap-3 mb-4">\
+                                <div class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center group-hover:bg-amber-100 transition shrink-0">\
+                                    <!-- Filename: logo .png -->\
+                                    <img src="logo .png" alt="Manson Logo" class="h-6 opacity-80">\
+                                </div>\
+                                <div>\
+                                    <h3 class="font-bold text-lg leading-tight">\uc0\u20840 \u26041 \u20301 \u35506 \u31243 \u37197 \u22871 </h3>\
+                                    <p class="text-[10px] text-slate-500">\uc0\u23560 \u23660 \u25945 \u26448  \u8231  \u37341 \u23565 \u24615 \u35347 \u32244 </p>\
+                                </div>\
+                            </div>\
+                            \
+                            <div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-slate-700">\
+                                <div class="flex items-start"><span class="text-amber-500 mr-2">\'95</span> <span><strong>\uc0\u29544 \u23478 \u20027 \u31558 \u35352 </strong> <span class="text-xs text-slate-500">- \u37341 \u23565 \u24615 \u32244 \u32722 </span></span></div>\
+                                <div class="flex items-start"><span class="text-amber-500 mr-2">\'95</span> <span><strong>\uc0\u20339 \u35422 \u20339 \u21477 \u21512 \u38598 </strong> <span class="text-xs text-slate-500">- \u21547 \u12298 \u23526 \u29992 \u35422 \u20856 \u12299 </span></span></div>\
+                                <div class="flex items-start"><span class="text-amber-500 mr-2">\'95</span> <span><strong>\uc0\u20154 \u29289 \u20363 \u23376 \u38598 \u25104 </strong> <span class="text-xs text-slate-500">- \u21476 \u20170 \u20013 \u22806 \u20363 \u23376 </span></span></div>\
+                                <div class="flex items-start"><span class="text-amber-500 mr-2">\'95</span> <span><strong>\uc0\u26143 \u32026 \u31684 \u25991 \u38598 </strong> <span class="text-xs text-slate-500">- 5** \u31684 \u25991 \u31034 \u31684 </span></span></div>\
+                                <div class="flex items-start"><span class="text-amber-500 mr-2">\'95</span> <span><strong>\uc0\u23458 \u35069 \u21270 \u38263 \u25991 </strong> <span class="text-xs text-slate-500">- \u37327 \u36523 \u35330 \u20570 \u38988 \u26448 </span></span></div>\
+                                <div class="flex items-start"><span class="text-amber-500 mr-2">\'95</span> <span><strong>\uc0\u30002 \u37096 \u31934 \u35712 \u22825 \u26360 </strong> <span class="text-xs text-slate-500">- \u31684 \u25991 \u37325 \u40670 \u32317 \u32080 </span></span></div>\
+                                <div class="col-span-2 flex items-start"><span class="text-amber-500 mr-2">\'95</span> <span><strong>\uc0\u21313 \u20108 \u31687 \u31684 \u25991 \u35422 \u35299 \u32244 \u32722 </strong> <span class="text-[10px] bg-slate-100 px-1 rounded text-slate-500">F6/Intensive</span></span></div>\
+                            </div>\
+                        </div>\
+                    </div>\
+                </div>\
+\
+            </div>\
+        </section>\
+\
+    </main>\
+\
+    <!-- Footer -->\
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">\
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">\
+            <div class="flex items-center gap-3">\
+                <!-- Filename: logo .png -->\
+                <img src="logo .png" alt="Footer Logo" class="h-8 opacity-80">\
+                <span class="font-bold text-slate-300">Manson Chinese</span>\
+            </div>\
+            <div class="text-sm">\
+                &copy; 2023 Manson Blue God Chinese. All rights reserved.\
+            </div>\
+            <div class="flex gap-4">\
+                <a href="#" class="hover:text-amber-400 transition"><i class="fab fa-instagram text-xl"></i></a>\
+                <a href="https://wa.link/iyr24t" target="_blank" class="hover:text-amber-400 transition"><i class="fab fa-whatsapp text-xl"></i></a>\
+            </div>\
+        </div>\
+    </footer>\
+\
+    <!-- Scripts -->\
+    <script>\
+        // Scroll Reveal Animation Script\
+        document.addEventListener('DOMContentLoaded', () => \{\
+            const observerOptions = \{\
+                root: null,\
+                rootMargin: '0px',\
+                threshold: 0.1 // Trigger when 10% of element is visible\
+            \};\
+\
+            const observer = new IntersectionObserver((entries, observer) => \{\
+                entries.forEach(entry => \{\
+                    if (entry.isIntersecting) \{\
+                        entry.target.classList.add('active');\
+                    \}\
+                \});\
+            \}, observerOptions);\
+\
+            // Observe all elements with .reveal class\
+            const revealElements = document.querySelectorAll('.reveal');\
+            revealElements.forEach(el => observer.observe(el));\
+            \
+            // Re-trigger observation when tab switches (since display changes)\
+            window.switchTab = function(tabName) \{\
+                // Update Navigation State\
+                document.querySelectorAll('.tab-btn').forEach(btn => \{\
+                    btn.classList.remove('active');\
+                \});\
+                document.getElementById('nav-' + tabName).classList.add('active');\
+\
+                // Get Target Section\
+                const targetSection = document.getElementById('view-' + tabName);\
+                \
+                // 1. Reset animations immediately (hide elements)\
+                targetSection.querySelectorAll('.reveal').forEach(el => \{\
+                    el.classList.remove('active');\
+                \});\
+\
+                // 2. Hide all sections, Show target\
+                document.querySelectorAll('.content-section').forEach(section => \{\
+                    section.classList.remove('active');\
+                \});\
+                targetSection.classList.add('active');\
+\
+                // 3. Scroll to top instantly\
+                window.scrollTo(\{ top: 0, behavior: 'auto' \});\
+\
+                // 4. Force Observer to re-check immediately since display changed\
+                setTimeout(() => \{\
+                    const newVisibleReveals = document.getElementById('view-' + tabName).querySelectorAll('.reveal');\
+                    newVisibleReveals.forEach(el => \{\
+                        el.classList.remove('active'); // Reset to trigger animation again\
+                        observer.observe(el);\
+                    \});\
+                \}, 100);\
+            \}\
+        \});\
+    </script>\
+</body>\
+</html>}
